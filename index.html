@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Camilo Zamorano - Arquitecto Urbanista</title>
+<meta name="description" content="Portafolio de Camilo Zamorano Barreda, arquitecto y planificador territorial con diez años de experiencia en urbanismo, visualización arquitectónica y sostenibilidad. Madrid, España." />
+<meta name="author" content="Camilo Zamorano Barreda" />
+<meta property="og:title" content="Camilo Zamorano - Arquitecto Urbanista" />
+<meta property="og:description" content="Arquitecto y planificador territorial. Urbanismo, visualización arquitectónica y desarrollo sostenible." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="assets/img/maqueta-virtual/img-08.jpg" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23141310'/><text x='50' y='68' font-size='52' font-family='Georgia,serif' fill='%23f6f5f1' text-anchor='middle'>cz</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Hanken+Grotesk:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script src="assets/manifest.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__brand" aria-label="Inicio">
+    <span class="nav__monogram">CZ</span>
+    <span class="nav__name">Camilo&nbsp;Zamorano</span>
+  </a>
+  <nav class="nav__links" id="navLinks" aria-label="Navegación principal">
+    <a href="#perfil">Perfil</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#fotografia">Fotografía</a>
+    <a href="#trayectoria">Trayectoria</a>
+    <a href="#contacto">Contacto</a>
+    <a href="assets/cv/CV-Camilo-Zamorano-2026.pdf" target="_blank" rel="noopener" class="nav__cv">CV ↗</a>
+  </nav>
+  <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="hero">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__head">
+    <p class="hero__name">Camilo Zamorano Barreda</p>
+    <h1 class="hero__title"><span class="reveal-line"><span>portafolio<span class="dot">.</span></span></span></h1>
+  </div>
+  <div class="hero__art">
+    <img src="assets/img/hero.png" alt="Render de maqueta virtual de vivienda" width="1500" height="635" fetchpriority="high" />
+  </div>
+  <a href="#proyectos" class="hero__scroll" aria-label="Ver proyectos">scroll ↓</a>
+</section>
+
+<!-- ===================== PERFIL ===================== -->
+<section class="perfil section" id="perfil">
+  <p class="eyebrow"><span>02</span> - Perfil</p>
+  <div class="perfil__body">
+    <h2 class="perfil__statement">Arquitecto y planificador territorial. Diseño y gestiono proyectos donde el <em>territorio</em>, las personas y la <em>sostenibilidad</em> se encuentran.</h2>
+    <div class="perfil__cols">
+      <p>Especializado en planificación urbana, gestión ambiental y desarrollo de políticas públicas, he trabajado en sostenibilidad, cambio climático, fortalecimiento institucional, transferencia tecnológica y gestión de residuos, articulando actores para promover un desarrollo territorial sostenible.</p>
+      <p>En el ámbito proyectual, he desarrollado y participado en diversos proyectos de arquitectura, aportando desde distintas herramientas digitales y análogas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROYECTOS ===================== -->
+<section class="proyectos section" id="proyectos">
+  <div class="section__head">
+    <p class="eyebrow"><span>03</span> - Proyectos seleccionados</p>
+    <div class="filters" id="filters" role="tablist" aria-label="Filtrar proyectos"></div>
+  </div>
+  <div class="grid" id="projectGrid"></div>
+</section>
+
+<!-- ===================== FOTOGRAFÍA ===================== -->
+<section class="fotografia section" id="fotografia">
+  <div class="section__head">
+    <p class="eyebrow"><span>04</span> - Fotografía</p>
+  </div>
+  <h2 class="foto__statement">Paisaje, ciudad y materia. Una colección de miradas entre Chile y España.</h2>
+  <div class="albums" id="albumGrid"></div>
+
+  <!-- Instagram: solo enlace -->
+  <div class="ig">
+    <a class="ig__head" href="https://www.instagram.com/elczamorano/" target="_blank" rel="noopener">
+      <span class="ig__label">Instagram</span>
+      <span class="ig__handle">@elczamorano ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== TRAYECTORIA ===================== -->
+<section class="trayectoria section" id="trayectoria">
+  <p class="eyebrow"><span>05</span> - Trayectoria</p>
+  <div class="tray__layout">
+    <div class="tray__col">
+      <h3 class="tray__h">Experiencia</h3>
+      <ol class="timeline">
+        <li><span class="tl__year">2025 - Hoy</span><div><h4>Arquitecto Consultor Técnico</h4><p class="tl__org">Ingeniería Sustentable</p><p class="tl__desc">Coordinación de la Hoja de Ruta del Programa Transforma Cambio Climático (Corfo) y la Estrategia de Transferencia Tecnológica para el Cambio Climático junto al Ministerio de Ciencia. Validación técnica de instrumentos estratégicos y postulación a fondos.</p></div></li>
+        <li><span class="tl__year">2022 - 2025</span><div><h4>Profesional Asesor</h4><p class="tl__org">SUBDERE · Ministerio del Interior</p><p class="tl__desc">Encargado regional del Subprograma de Residuos Sólidos Domiciliarios, coordinando 30 comunas. Evaluación de proyectos PMB y PMU en la Región de Los Lagos y contraparte técnica de equipos SECPLAN.</p></div></li>
+        <li><span class="tl__year">2021 - 2022</span><div><h4>Coordinador de Proyectos</h4><p class="tl__org">Fundación Urbanismo Social</p><p class="tl__desc">Liderazgo de proyectos regionales de urbanismo y arquitectura. Responsable del Programa de Habitabilidad Primaria en asentamientos de Puerto Montt y Calbuco.</p></div></li>
+        <li><span class="tl__year">2019 - 2021</span><div><h4>Coordinador de Proyectos</h4><p class="tl__org">Centro de Inteligencia Territorial · UAI</p><p class="tl__desc">Estudios para entidades públicas y privadas liderando equipos multidisciplinarios. Análisis territorial aplicado con Sistemas de Información Geográfica (SIG).</p></div></li>
+        <li><span class="tl__year">2017 - 2018</span><div><h4>Coordinador de Proyectos</h4><p class="tl__org">Fundación Mi Parque</p><p class="tl__desc">Diseño de proyectos para la recuperación de áreas verdes en Chile, procesos participativos y supervisión técnica de obras.</p></div></li>
+        <li><span class="tl__year">2015 - 2017</span><div><h4>Coordinador de Proyectos</h4><p class="tl__org">Gestión de vivienda CONSOLIDA</p><p class="tl__desc">Coordinación general de proyectos de vivienda social DS 49, integrando arquitectura y especialidades junto a comités de vivienda.</p></div></li>
+      </ol>
+    </div>
+    <div class="tray__col">
+      <h3 class="tray__h">Formación</h3>
+      <ol class="edu">
+        <li><span class="tl__year">2025</span><p>Análisis de Datos Socioespacial con R · <em>U. de Chile</em></p></li>
+        <li><span class="tl__year">2023</span><p>Diplomado en Planificación Sostenible de Ciudades Lacustres · <em>U. de Concepción</em></p></li>
+        <li><span class="tl__year">2021</span><p>Diplomado en Docencia en Arquitectura · <em>U. de Chile</em></p></li>
+        <li><span class="tl__year">2018 - 19</span><p>Máster en Planificación Territorial y Gestión Ambiental · <em>U. de Barcelona</em></p></li>
+        <li><span class="tl__year">2009 - 15</span><p>Arquitecto, mención Urbanismo y Paisaje · <em>U. Diego Portales</em></p></li>
+      </ol>
+      <h3 class="tray__h tray__h--gap">Competencias</h3>
+      <div class="skills">
+        <div class="skill__group"><span class="skill__cat">SIG</span><span>ArcGIS</span><span>QGIS</span></div>
+        <div class="skill__group"><span class="skill__cat">Modelado</span><span>AutoCAD</span><span>Revit</span><span>ArchiCAD</span><span>SketchUp</span><span>Enscape</span></div>
+        <div class="skill__group"><span class="skill__cat">Gráfica</span><span>Photoshop</span><span>InDesign</span><span>Illustrator</span></div>
+        <div class="skill__group"><span class="skill__cat">IA</span><span>Claude</span><span>ChatGPT</span><span>Gemini</span></div>
+        <div class="skill__group"><span class="skill__cat">Idiomas</span><span>Español - nativo</span><span>Inglés - intermedio</span></div>
+      </div>
+      <a href="assets/cv/CV-Camilo-Zamorano-2026.pdf" target="_blank" rel="noopener" class="btn-cv">Descargar CV completo (PDF) ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TFM ===================== -->
+<section class="tfm section" id="tfm">
+  <p class="eyebrow"><span>06</span> - Trabajo Final de Máster</p>
+  <div class="tfm__row">
+    <article class="tfm__card" id="tfmCard" tabindex="0" role="button" aria-label="Abrir presentación del TFM">
+      <div class="tfm__frame">
+        <img loading="lazy" src="assets/img/tfm/img-01.jpg" alt="Presentación TFM Camilo Zamorano" />
+        <span class="tfm__zoom">Ampliar ⤢</span>
+      </div>
+    </article>
+    <div class="tfm__info">
+      <h3 class="tfm__title">Máster en Planificación Territorial y Gestión Ambiental</h3>
+      <p class="tfm__desc">Presentación final del Trabajo de Fin de Máster, Universidad de Barcelona. Haz clic para verla completa.</p>
+      <a class="tfm__pdf" href="assets/cv/Presentacion-TFM-Camilo.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACTO ===================== -->
+<section class="contacto section" id="contacto">
+  <p class="eyebrow"><span>07</span> - Contacto</p>
+  <div class="contacto__links">
+    <a href="mailto:c.zamoranobarreda@gmail.com" class="contacto__link">
+      <span class="cl__label">Email</span>
+      <span class="cl__value">c.zamoranobarreda@gmail.com</span>
+    </a>
+    <a href="https://www.linkedin.com/in/camilo-zamorano-barreda-2a2b37120" target="_blank" rel="noopener" class="contacto__link">
+      <span class="cl__label">LinkedIn</span>
+      <span class="cl__value">/camilo-zamorano-barreda ↗</span>
+    </a>
+    <a href="https://www.instagram.com/elczamorano/" target="_blank" rel="noopener" class="contacto__link">
+      <span class="cl__label">Instagram</span>
+      <span class="cl__value">@elczamorano ↗</span>
+    </a>
+    <div class="contacto__link contacto__link--static">
+      <span class="cl__label">Ubicación</span>
+      <span class="cl__value">Madrid, España</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> Camilo Zamorano Barreda</span>
+  <span class="footer__mid">Arquitecto Urbanista</span>
+  <a href="#top" class="footer__top">Volver arriba ↑</a>
+</footer>
+
+<!-- ===================== LIGHTBOX ===================== -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Galería">
+  <button class="lb__close" id="lbClose" aria-label="Cerrar">✕</button>
+  <button class="lb__nav lb__prev" id="lbPrev" aria-label="Anterior">‹</button>
+  <button class="lb__nav lb__next" id="lbNext" aria-label="Siguiente">›</button>
+  <div class="lb__stage">
+    <figure class="lb__figure">
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+  </div>
+  <div class="lb__counter"><span id="lbIndex">1</span> / <span id="lbTotal">1</span></div>
+</div>
+
+</body>
+</html>
